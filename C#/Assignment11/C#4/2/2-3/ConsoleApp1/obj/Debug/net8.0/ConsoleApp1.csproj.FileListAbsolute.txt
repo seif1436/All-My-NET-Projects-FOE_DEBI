@@ -1,0 +1,14 @@
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment11\C#4\2\2-3\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll

@@ -1,0 +1,47 @@
+﻿@model Assignment2.Models.Course
+
+@{
+    ViewData["Title"] = "Edit Course";
+}
+
+<h1>Edit Course: @Model.Name</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form method="post" action="/Course/Edit">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" asp-for="Id" />
+
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="MinDegree" class="form-label"></label>
+                <input asp-for="MinDegree" class="form-control" />
+                <span asp-validation-for="MinDegree" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DepartmentId" class="form-label"></label>
+                <select asp-for="DepartmentId" class="form-control"
+                        asp-items="@(ViewBag.Departments as List<Microsoft.AspNetCore.Mvc.Rendering.SelectListItem>)">
+                    <option value="">-- Select Department --</option>
+                </select>
+                <span asp-validation-for="DepartmentId" class="text-danger"></span>
+            </div>
+
+            <hr />
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+            <a href="/Course/Index" class="btn btn-outline-secondary">Cancel</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

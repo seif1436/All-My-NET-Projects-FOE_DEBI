@@ -1,0 +1,42 @@
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.exe
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.deps.json
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.runtimeconfig.json
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.dll
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.pdb
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.AssemblyInfo.cs
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.dll
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\refint\Task8 Part2.dll
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.pdb
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.genruntimeconfig.cache
+C:\Users\User\Desktop\MohamedEssamC#Task8\Task8 Part2\Task8 Part2\obj\Debug\net8.0\ref\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.exe
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.deps.json
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.runtimeconfig.json
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\bin\Debug\net8.0\Task8 Part2.pdb
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.GeneratedMSBuildEditorConfig.editorconfig
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.AssemblyInfoInputs.cache
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.AssemblyInfo.cs
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.csproj.CoreCompileInputs.cache
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\refint\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.pdb
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\Task8 Part2.genruntimeconfig.cache
+E:\pictures\Desktop\tec(Depi)\mohamedessam\C-Task8-main\C-Task8-main\Part02\Task8 Part2\Task8 Part2\obj\Debug\net8.0\ref\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\bin\Debug\net8.0\Task8 Part2.exe
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\bin\Debug\net8.0\Task8 Part2.deps.json
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\bin\Debug\net8.0\Task8 Part2.runtimeconfig.json
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\bin\Debug\net8.0\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\bin\Debug\net8.0\Task8 Part2.pdb
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.GeneratedMSBuildEditorConfig.editorconfig
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.AssemblyInfoInputs.cache
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.AssemblyInfo.cs
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.csproj.CoreCompileInputs.cache
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\refint\Task8 Part2.dll
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.pdb
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\Task8 Part2.genruntimeconfig.cache
+E:\pictures\Desktop\tec(Depi)\TaskDepi\Assignment15\Part2\Code\Task8 Part2\obj\Debug\net8.0\ref\Task8 Part2.dll

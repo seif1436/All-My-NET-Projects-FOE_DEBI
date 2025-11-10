@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\migrations\\20251109010442_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:migrations\\20251109010442_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|e:\\pictures\\desktop\\tec(depi)\\taskdepi\\mvc\\assignment 32\\1\\assignment 1\\assignment 1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71EC5109-4BAA-4D35-BAFA-E580BEF2D6EE}|Assignment 1.csproj|solutionrelative:assignment 1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 24,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAIwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:12:45.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251109010442_InitialCreate.cs",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Migrations\\20251109010442_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251109010442_InitialCreate.cs",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Migrations\\20251109010442_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251109010442_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:04:43.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:00:46.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T00:59:39.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T00:59:04.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T00:58:14.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Assignment 1",
+              "DocumentMoniker": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Assignment 1.csproj",
+              "RelativeDocumentMoniker": "Assignment 1.csproj",
+              "ToolTip": "E:\\pictures\\Desktop\\tec(Depi)\\TaskDepi\\Mvc\\Assignment 32\\1\\Assignment 1\\Assignment 1.csproj",
+              "RelativeToolTip": "Assignment 1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-09T00:57:22.389Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

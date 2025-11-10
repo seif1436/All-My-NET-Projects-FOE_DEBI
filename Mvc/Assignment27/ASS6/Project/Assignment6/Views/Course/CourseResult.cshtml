@@ -1,0 +1,28 @@
+﻿@model Assignment2.Models.CourseResultViewModel
+
+@{
+    ViewData["Title"] = "Course Result";
+}
+
+<h1>Course Result</h1>
+<hr />
+
+<div class="card shadow mb-4 p-4">
+    <h2>Student: @Model.StudentName</h2>
+    <h3>Course: @Model.CourseName</h3>
+    <hr />
+
+    <h1 class="@Model.ResultColorClass">
+        Grade: @Model.Grade
+        @if (@Model.ResultColorClass == "text-success")
+        {
+            <span>(Passed)</span>
+        }
+        else
+        {
+            <span>(Failed)</span>
+        }
+    </h1>
+</div>
+
+<a href="/Student/Index" class="btn btn-outline-secondary">Back to Students</a>

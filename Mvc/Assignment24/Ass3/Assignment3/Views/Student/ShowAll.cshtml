@@ -1,0 +1,32 @@
+﻿@model List<Assignment2.Models.Student>
+@{
+    ViewData["Title"] = "All Students";
+}
+
+<h1>All Students</h1>
+
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th>Student Name</th>
+            <th>Age</th>
+            <th>Department</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Name</td>
+                <td>@student.Age</td>
+                <td>@student.Department.Name</td>
+                <td>
+                    <a href="/Student/ShowDetails/@student.Id" class="btn btn-primary">
+                        Show Details
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

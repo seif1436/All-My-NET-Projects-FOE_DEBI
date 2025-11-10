@@ -1,0 +1,42 @@
+﻿@model Assignment2.ViewModels.DeptStudentReportViewModel
+@{
+    ViewData["Title"] = "Department Student Report";
+}
+
+<h1>Report for: @Model.DepartmentName</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <h3>Report Details</h3>
+        <dl>
+            <dt>Department Name:</dt>
+            <dd>@Model.DepartmentName</dd>
+
+            <dt>Department State:</dt>
+            <dd>
+                <strong>@Model.DepartmentState</strong>
+            </dd>
+        </dl>
+    </div>
+    <div class="col-md-6">
+        <h3>Students (Age > 25)</h3>
+
+        @if (Model.OldStudentsDropdown.Any())
+        {
+            <label class="form-label">List of Students:</label>
+            <select class="form-control" asp-items="@Model.OldStudentsDropdown">
+                <option value="">-- Select a Student --</option>
+            </select>
+        }
+        else
+        {
+            <div class="alert alert-warning">
+                No students found in this department with age > 25.
+            </div>
+        }
+    </div>
+</div>
+
+<br />
+<a href="/Department/ShowAll" class="btn btn-outline-secondary">Back to List</a>
